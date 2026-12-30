@@ -10,6 +10,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Nothing pending.
 
+## [1.2.0] - 2026-12-31
+
+### Changed
+- Project renamed from `Instances_PFSP` to `Instances_permutation_flowshop`: the repository folder, the README title and the `origin` remote all follow the new name. The consumer contract is unchanged - the consuming solver still overrides its default instance directory through the `IISO_PFSP_INSTANCES` environment variable.
+- The 120 `Instances_taillard/` files were re-spaced to the whitespace convention already used by `Instances_vrf_small/` and `Instances_vrf_large/`: no leading blank on any line, a single blank between values, one trailing blank per data row, CRLF and a final newline (the upstream three-column right-aligned padding, and the stray trailing blank line in five files, are gone). Only whitespace changed - the token sequence of every file was asserted identical before and after - so the 480 VFR files remain byte-identical to upstream while the 120 Taillard files are value-identical only. README section 3/6 and `Format_Standard/统一格式规范.md` section 4/6 record the new convention and the provenance consequence.
+- `VERSION` bumped to `1.2.0` and the README footer follows it.
+
+## [1.1.0] - 2026-12-31
+
+### Changed
+- Instance layout reorganized into three top-level folders at the repository root: `Instances_taillard/` (120 files, `tai<n>_<m>_<i>.txt`), `Instances_vrf_small/` (240 files) and `Instances_vrf_large/` (240 files, both `VFR<n>_<m>_<i>_Gap.txt`). The upstream `insts/Taillard|Small|Large` three-level structure and the `Instances_cats_pfsp/` wrapper are gone; the move was done with `git mv`, so no file was renamed or rewritten at this point (`Instances_taillard/` was re-spaced later in 1.2.0).
+- Composition drops from 603 to 600 files. The three classics `ta01`-`ta03` are no longer carried separately: their tables are identical (whitespace aside, verified token by token) to `Instances_taillard/tai20_5_0.txt`-`tai20_5_2.txt`, and section 5 of the README now registers their known makespans (1278 / 1359 / 1081) on those files.
+- `Format_Standard/统一格式规范.md` section 2 gained a folder column and now states the flat `Instances_<family>` layout; section 5 counts and the section 7 provenance/licensing wording were updated to 600 files and to the `librallu/dogs-pfsp` upstream (`librallu/cats-pfsp` named in 1.0.0 is dead).
+- README restructured around the literature: a new section 1 is an annotated table of the eight cited studies (what each contributes to these 600 files and which folder it governs), followed by reading orders for data and modelling users, the best-known-value caveat and the `js-aguiar/permutation-flowshop` name mapping; the remaining sections are problem, instance sets, file format, objectives and provenance, renumbered 2-6 accordingly.
+- README section 1 cross-references `js-aguiar/permutation-flowshop`, which publishes the same 600 tables under a different organization (`benchmark instances/taillard instances/ta001`-`ta120` with Taillard's official numbering and job-major `machine time` pairs, plus `benchmark instances/vrf instances/{Small,Large}/`); section 3 records the name mapping between the two layouts.
+
 ## [1.0.0] - 2026-11-27
 
 ### Added
