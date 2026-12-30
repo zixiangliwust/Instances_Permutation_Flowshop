@@ -1,4 +1,4 @@
-# Instances_permutation_flowshop
+# Instances_Permutation_Flowshop
 Instances for the permutation flowshop scheduling problem (PFSP) to minimize the makespan and (or) the total flowtime  
 
 This repository ships the 600 machine-major benchmark tables that the flowshop literature works on - the 120 Taillard instances of [1] and the 480 "VFR" instances of the hard benchmark in [2] - split into `Instances_taillard/` (120), `Instances_vrf_small/` (240) and `Instances_vrf_large/` (240). Section 1 maps the literature of these cases: who defined them, what each study contributes, and which folder each one governs. Sections 2-6 record the problem, the file layout, the objectives and the provenance.
