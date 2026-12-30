@@ -13,7 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.2.0] - 2026-12-31
 
 ### Changed
-- Project renamed from `Instances_PFSP` to `Instances_Permutation_Flowshop`: the repository folder, the README title and the `origin` remote all follow the new name. The consumer contract is unchanged - the consuming solver still overrides its default instance directory through the `IISO_PFSP_INSTANCES` environment variable.
+- Project renamed from `Instances_PFSP` to `Instances_Permutation_Flowshop`: the local folder, the GitHub repository, the README title and the `origin` remote all follow the new name. The consumer contract is unchanged - the consuming solver still overrides its default instance directory through the `IISO_PFSP_INSTANCES` environment variable.
 - The 120 `Instances_taillard/` files were re-spaced to the whitespace convention already used by `Instances_vrf_small/` and `Instances_vrf_large/`: no leading blank on any line, a single blank between values, one trailing blank per data row, CRLF and a final newline (the upstream three-column right-aligned padding, and the stray trailing blank line in five files, are gone). Only whitespace changed - the token sequence of every file was asserted identical before and after - so the 480 VFR files remain byte-identical to upstream while the 120 Taillard files are value-identical only. README section 3/6 and `Format_Standard/统一格式规范.md` section 4/6 record the new convention and the provenance consequence.
 - `VERSION` bumped to `1.2.0` and the README footer follows it.
 
